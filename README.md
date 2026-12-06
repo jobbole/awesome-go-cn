@@ -1394,6 +1394,7 @@
 * [firewalld-rest](https://github.com/prashantgupta24/firewalld-rest) :  用于动态更新`linux`服务器上的`firewalld`规则的定时程序。
 * [go-generate-password](https://github.com/m1/go-generate-password) : 密码生成器,可以作为客户端使用或者作为代码库使用。  
 * [go-password-validator](https://github.com/lane-c-wagner/go-password-validator) :  用于原始加密熵值的密码验证器。
+* [govulndb-go-security-mcp](https://www.mcpstamp.com/free-servers/govulndb-go-security-mcp/) - Open MCP server for querying the official Go Vulnerability Database by advisory ID or alias. ([GitHub](https://github.com/theluckystrike/govulndb-go-security-mcp))
 * [go-yara](https://github.com/hillu/go-yara) : Go Bindings for[YARA](https://github.com/plusvic/yara) 恶意软件研究人员（以及其他所有人）的模式匹配瑞士刀"。
 * [goArgonPass](https://github.com/dwin/goArgonPass) : `Argon2`密码散列和验证,旨在与现有的Python和PHP实现兼容。
 * [goSecretBoxPassword](https://github.com/dwin/goSecretBoxPassword) :   用于安全地散列和加密密码的`go`语言包。
